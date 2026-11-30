@@ -1,10 +1,10 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-11-29T06:17-07:00",
- "hash": "801643148cc09f71",
+ "updated": "2026-11-30T08:18-07:00",
+ "hash": "f193a66d8e830eb8",
  "range": [
-  "2026-11-29",
-  "2027-03-29"
+  "2026-11-30",
+  "2027-03-30"
  ],
  "timezone": "America/Denver",
  "items": [
@@ -1305,6 +1305,19 @@
    "venue": "Office Conference Room",
    "onCampus": false,
    "group": "Grief Share | Support Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
+   "id": "10376-2027-03-30",
+   "title": "Silver Warriors (Ages 55+) | Seniors Group",
+   "desc": "We seek to provide opportunities to learn from one another, to serve one another, to encourage one another, and to pray for one another. There is no set format but we will allow the Holy Spirit to guide and direct us each week. The primary meeting will be every Tuesday, but we expect to see smaller groups choose to meet over a meal, take an easy hike, or undertake a service project at different times and places.",
+   "start": "2027-03-30T10:00:00-06:00",
+   "end": "2027-03-30T12:00:00-06:00",
+   "allDay": false,
+   "venue": "Classroom 1-2",
+   "onCampus": false,
+   "group": "Silver Warriors (Ages 55+) | Seniors Group",
    "category": "Connect Groups",
    "type": "Open To All"
   }

@@ -1,7 +1,7 @@
 {
  "source": "YouTube playlist PL0-75bzYYynk7GXBRfMBT-JD0AyuKTZIo via scripts/sermon_sync.py",
- "updated": "2026-11-30T00:47+00:00",
- "hash": "56c63ce736f1f2c7",
+ "updated": "2026-11-30T12:19+00:00",
+ "hash": "0400ce854589fb0c",
  "photo": "https://res.cloudinary.com/thechurchcov3production/image/fetch/f_auto/https://media.thechurchcoassets.com/accounts/4185/3ef0c3a8-9624-465e-b509-a4f7ac81586c-./20261129-web-hero__largepreview__.webp",
  "items": [
   {
@@ -13,14 +13,6 @@
    "service": "tykeTbbvlv4"
   },
   {
-   "id": "N9K6QfkVNjI",
-   "title": "When the Silent Father Speaks",
-   "speaker": "Michael Petillo",
-   "date": "November 22, 2026",
-   "thumb": "https://i.ytimg.com/vi/N9K6QfkVNjI/hqdefault.jpg",
-   "service": "xFfLuTcNhdw"
-  },
-  {
    "id": "Pux9AYf6dO8",
    "title": "The Imageless God",
    "speaker": "Michael Petillo",
@@ -29,12 +21,20 @@
    "service": "WjxighRMbW8"
   },
   {
-   "id": "F4lEL8bnik0",
-   "title": "You Can't Scare the Hell Out of People",
+   "id": "zOvP-KGQ0eA",
+   "title": "Disruption",
+   "speaker": "Nicky Cruz",
+   "date": "November 1, 2026",
+   "thumb": "https://i.ytimg.com/vi/zOvP-KGQ0eA/hqdefault.jpg",
+   "service": "bkz2Gm14nbg"
+  },
+  {
+   "id": "u_kH54cwvpY",
+   "title": "The Cost of a Comfortable Church",
    "speaker": "Michael Petillo",
-   "date": "November 8, 2026",
-   "thumb": "https://i.ytimg.com/vi/F4lEL8bnik0/hqdefault.jpg",
-   "service": "WF2vbayRiuw"
+   "date": "October 25, 2026",
+   "thumb": "https://i.ytimg.com/vi/u_kH54cwvpY/hqdefault.jpg",
+   "service": "LgV4vzXHduw"
   }
  ]
 }

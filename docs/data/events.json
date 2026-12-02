@@ -1,10 +1,10 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-11-30T08:18-07:00",
- "hash": "f193a66d8e830eb8",
+ "updated": "2026-12-01T21:23-07:00",
+ "hash": "4e68b2657715dd0a",
  "range": [
-  "2026-11-30",
-  "2027-03-30"
+  "2026-12-01",
+  "2027-03-31"
  ],
  "timezone": "America/Denver",
  "items": [
@@ -300,19 +300,6 @@
    "desc": "We seek to provide opportunities to learn from one another, to serve one another, to encourage one another, and to pray for one another. There is no set format but we will allow the Holy Spirit to guide and direct us each week. The primary meeting will be every Tuesday, but we expect to see smaller groups choose to meet over a meal, take an easy hike, or undertake a service project at different times and places.",
    "start": "2026-12-22T10:00:00-07:00",
    "end": "2026-12-22T12:00:00-07:00",
-   "allDay": false,
-   "venue": "Classroom 1-2",
-   "onCampus": false,
-   "group": "Silver Warriors (Ages 55+) | Seniors Group",
-   "category": "Connect Groups",
-   "type": "Open To All"
-  },
-  {
-   "id": "10376-2026-12-29",
-   "title": "Silver Warriors (Ages 55+) | Seniors Group",
-   "desc": "We seek to provide opportunities to learn from one another, to serve one another, to encourage one another, and to pray for one another. There is no set format but we will allow the Holy Spirit to guide and direct us each week. The primary meeting will be every Tuesday, but we expect to see smaller groups choose to meet over a meal, take an easy hike, or undertake a service project at different times and places.",
-   "start": "2026-12-29T10:00:00-07:00",
-   "end": "2026-12-29T12:00:00-07:00",
    "allDay": false,
    "venue": "Classroom 1-2",
    "onCampus": false,
@@ -1319,6 +1306,32 @@
    "onCampus": false,
    "group": "Silver Warriors (Ages 55+) | Seniors Group",
    "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
+   "id": "10369-2027-03-31",
+   "title": "Middle School - Rooted",
+   "desc": "The Springs Church / Tent Area\n\n Colorado Springs CO\n\nStudents can be dropped off at the starting at 6:15pm. Service will be in the Tent Area.\n\nFor pick-up, students will be in the Tent Area.",
+   "start": "2027-03-31T18:30:00-06:00",
+   "end": "2027-03-31T20:30:00-06:00",
+   "allDay": false,
+   "venue": "Tent",
+   "onCampus": false,
+   "group": "Rooted Middle School Student Ministry",
+   "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "10460-2027-03-31",
+   "title": "Springs High School",
+   "desc": "High School Youth Group",
+   "start": "2027-03-31T18:30:00-06:00",
+   "end": "2027-03-31T20:00:00-06:00",
+   "allDay": false,
+   "venue": "Staff Cleaning Crew",
+   "onCampus": false,
+   "group": "Anthem Youth",
+   "category": "Student Ministries",
    "type": "Open To All"
   }
  ]

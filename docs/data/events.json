@@ -1,26 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-01T21:23-07:00",
- "hash": "4e68b2657715dd0a",
+ "updated": "2026-12-02T21:56-07:00",
+ "hash": "782c2d5cf2f2fa2b",
  "range": [
-  "2026-12-01",
-  "2027-03-31"
+  "2026-12-02",
+  "2027-04-01"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "10376-2026-12-01",
-   "title": "Silver Warriors (Ages 55+) | Seniors Group",
-   "desc": "We seek to provide opportunities to learn from one another, to serve one another, to encourage one another, and to pray for one another. There is no set format but we will allow the Holy Spirit to guide and direct us each week. The primary meeting will be every Tuesday, but we expect to see smaller groups choose to meet over a meal, take an easy hike, or undertake a service project at different times and places.",
-   "start": "2026-12-01T10:00:00-07:00",
-   "end": "2026-12-01T12:00:00-07:00",
-   "allDay": false,
-   "venue": "Classroom 1-2",
-   "onCampus": false,
-   "group": "Silver Warriors (Ages 55+) | Seniors Group",
-   "category": "Connect Groups",
-   "type": "Open To All"
-  },
   {
    "id": "10765-2026-12-02",
    "title": "Men's Mentorship Initiative | Training Group",

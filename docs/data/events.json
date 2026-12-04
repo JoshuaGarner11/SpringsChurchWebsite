@@ -1,26 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-03T22:53-07:00",
- "hash": "3dcfca32c812aff2",
+ "updated": "2026-12-04T07:44-07:00",
+ "hash": "10c38cc180880528",
  "range": [
-  "2026-12-03",
-  "2027-04-02"
+  "2026-12-04",
+  "2027-04-03"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "11000-2026-12-03",
-   "title": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
-   "desc": "Looking to brush up your dancing skills? In sixteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club.",
-   "start": "2026-12-03T18:30:00-07:00",
-   "end": "2026-12-03T20:30:00-07:00",
-   "allDay": false,
-   "venue": "Springs Church",
-   "onCampus": true,
-   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
-   "category": "Connect Groups",
-   "type": "Open To All"
-  },
   {
    "id": "10461-2026-12-04",
    "title": "Friday Prayer | Men's Group",
@@ -1526,6 +1513,19 @@
    "venue": "Garage/YA Room",
    "onCampus": false,
    "group": "Young Adults",
+   "category": "Adult Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11100-2027-04-03",
+   "title": "Springs Men | Breakfast Gathering",
+   "desc": "Our monthly Springs Men Breakfast gathering takes place the 1st Saturday of every month at 8AM in the Kids Auditorium. We gather around tables for food and fellowship. This is a great opportunity to meet new friends. We typically hear from a speaker and then follow up with conversation. Bring your son, brother or neighbor. We hope to see you there!\n\nWe ask for a $10 donation to help cover the cost of food for you and someone else who may not be able to afford it. You also have the option of paying in cash on Saturday. Park in the back lot and enter through the ramp to the Kids Auditorium. Look for the signs.",
+   "start": "2027-04-03T08:00:00-06:00",
+   "end": "2027-04-03T09:30:00-06:00",
+   "allDay": false,
+   "venue": "Kids' Auditorium",
+   "onCampus": false,
+   "group": "Springs Men",
    "category": "Adult Ministries",
    "type": "Open To All"
   }

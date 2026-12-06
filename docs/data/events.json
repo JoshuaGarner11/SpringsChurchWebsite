@@ -1,52 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-05T07:17-07:00",
- "hash": "d2476da2aef003eb",
+ "updated": "2026-12-06T04:58-07:00",
+ "hash": "bdc226f1d2e89236",
  "range": [
-  "2026-12-05",
-  "2027-04-04"
+  "2026-12-06",
+  "2027-04-05"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "11100-2026-12-05",
-   "title": "Springs Men | Breakfast Gathering",
-   "desc": "Our monthly Springs Men Breakfast gathering takes place the 1st Saturday of every month at 8AM in the Kids Auditorium. We gather around tables for food and fellowship. This is a great opportunity to meet new friends. We typically hear from a speaker and then follow up with conversation. Bring your son, brother or neighbor. We hope to see you there!\n\nWe ask for a $10 donation to help cover the cost of food for you and someone else who may not be able to afford it. You also have the option of paying in cash on Saturday. Park in the back lot and enter through the ramp to the Kids Auditorium. Look for the signs.",
-   "start": "2026-12-05T08:00:00-07:00",
-   "end": "2026-12-05T09:30:00-07:00",
-   "allDay": false,
-   "venue": "Kids' Auditorium",
-   "onCampus": false,
-   "group": "Springs Men",
-   "category": "Adult Ministries",
-   "type": "Open To All"
-  },
-  {
-   "id": "10439-2026-12-05",
-   "title": "Springs Men's Breakfast Gathering",
-   "desc": "Our monthly Springs Men Breakfast gathering takes place the 1st Saturday of every month at 8AM in the Kids Auditorium. We gather around tables for food and fellowship. This is a great opportunity to meet new friends. We typically hear from a speaker and then follow up with conversation. Bring your son, brother or neighbor. We hope to see you there!\n\nWe ask for a $10 donation to help cover the cost of food for you and someone else who may not be able to afford it. You also have the option of paying in cash on Saturday. Park in the back lot and enter through the ramp to the Kids Auditorium. Look for the signs.",
-   "start": "2026-12-05T08:00:00-07:00",
-   "end": "2026-12-05T09:30:00-07:00",
-   "allDay": false,
-   "venue": "Kids' Auditorium",
-   "onCampus": false,
-   "group": "Springs Men",
-   "category": "Adult Ministries",
-   "type": "Open To All"
-  },
-  {
-   "id": "11054-2026-12-05",
-   "title": "Springs Women | Christmas Tea",
-   "desc": "The annual Springs Women Christmas Tea takes place Saturday, December 5, from 1-3PM in the Main Lobby and Sanctuary. Come enjoy an afternoon of tea and fellowship with the women of Springs as we celebrate the Christmas season together.\n\nSeats are $25 each, and you'll pick the table you'd like to join when you register. Childcare is available for this event. Please register yourself and/or your child by Tuesday, December 1, when registration closes.",
-   "start": "2026-12-05T13:00:00-07:00",
-   "end": "2026-12-05T15:00:00-07:00",
-   "allDay": false,
-   "venue": "Coffee Bar",
-   "onCampus": false,
-   "group": "Springs Women",
-   "category": "Adult Ministries",
-   "type": "Open To All"
-  },
   {
    "id": "11318-2026-12-06",
    "title": "Springs Kids Volunteer",
@@ -1501,6 +1462,19 @@
    "onCampus": true,
    "group": "Springs Kids Volunteer",
    "category": "Children Ministry Volunteers",
+   "type": "Open To All"
+  },
+  {
+   "id": "11292-2027-04-05",
+   "title": "Grief Share | Support Group",
+   "desc": "As Jesus walks through life with us, one of the most difficult times we face is losing someone dear to us, a spouse, a child, a parent, a friend. GriefShare is a safe, welcoming support group where people understand the difficult emotions of grief and provide guidance, help, and encouragement after the death of a loved one. Springs Church will host a 13-week GriefShare support group on Monday nights, beginning January 4. Please join us and others going through the grief process, receiving peace and comfort the Lord provides.",
+   "start": "2027-04-05T18:30:00-06:00",
+   "end": "2027-04-05T20:00:00-06:00",
+   "allDay": false,
+   "venue": "Office Conference Room",
+   "onCampus": false,
+   "group": "Grief Share | Support Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   }
  ]

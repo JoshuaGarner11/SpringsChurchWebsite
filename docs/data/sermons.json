@@ -1,9 +1,17 @@
 {
  "source": "YouTube playlist PL0-75bzYYynk7GXBRfMBT-JD0AyuKTZIo via scripts/sermon_sync.py",
- "updated": "2026-12-01T03:10+00:00",
- "hash": "56c63ce736f1f2c7",
- "photo": "https://res.cloudinary.com/thechurchcov3production/image/fetch/f_auto/https://media.thechurchcoassets.com/accounts/4185/3ef0c3a8-9624-465e-b509-a4f7ac81586c-./20261129-web-hero__largepreview__.webp",
+ "updated": "2026-12-07T00:39+00:00",
+ "hash": "fc2419819df6f395",
+ "photo": "https://res.cloudinary.com/thechurchcov3production/image/fetch/f_auto/https://media.thechurchcoassets.com/accounts/4185/fe6b2eba-129f-4c41-9a69-b2c86d705d97-./Who-Gets-to-Name-the-Child-web-hero-16x9__largepreview__.webp",
  "items": [
+  {
+   "id": "y2Dfc9Gh0C8",
+   "title": "Who Gets to Name the Child?",
+   "speaker": "Michael Petillo",
+   "date": "December 6, 2026",
+   "thumb": "https://i.ytimg.com/vi/y2Dfc9Gh0C8/hqdefault.jpg",
+   "service": "dey5xTIhg70"
+  },
   {
    "id": "7keP1_b8BR4",
    "title": "The Watchman Within",
@@ -27,14 +35,6 @@
    "date": "November 15, 2026",
    "thumb": "https://i.ytimg.com/vi/Pux9AYf6dO8/hqdefault.jpg",
    "service": "WjxighRMbW8"
-  },
-  {
-   "id": "F4lEL8bnik0",
-   "title": "You Can't Scare the Hell Out of People",
-   "speaker": "Michael Petillo",
-   "date": "November 8, 2026",
-   "thumb": "https://i.ytimg.com/vi/F4lEL8bnik0/hqdefault.jpg",
-   "service": "WF2vbayRiuw"
   }
  ]
 }

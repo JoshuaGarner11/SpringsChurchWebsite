@@ -1,26 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-06T04:58-07:00",
- "hash": "bdc226f1d2e89236",
+ "updated": "2026-12-07T06:11-07:00",
+ "hash": "2daacd7657f95ee7",
  "range": [
-  "2026-12-06",
-  "2027-04-05"
+  "2026-12-07",
+  "2027-04-06"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "11318-2026-12-06",
-   "title": "Springs Kids Volunteer",
-   "desc": "",
-   "start": "2026-12-06T10:00:00-07:00",
-   "end": "2026-12-06T12:00:00-07:00",
-   "allDay": false,
-   "venue": "",
-   "onCampus": true,
-   "group": "Springs Kids Volunteer",
-   "category": "Children Ministry Volunteers",
-   "type": "Open To All"
-  },
   {
    "id": "10376-2026-12-08",
    "title": "Silver Warriors (Ages 55+) | Seniors Group",
@@ -1474,6 +1461,19 @@
    "venue": "Office Conference Room",
    "onCampus": false,
    "group": "Grief Share | Support Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
+   "id": "10376-2027-04-06",
+   "title": "Silver Warriors (Ages 55+) | Seniors Group",
+   "desc": "We seek to provide opportunities to learn from one another, to serve one another, to encourage one another, and to pray for one another. There is no set format but we will allow the Holy Spirit to guide and direct us each week. The primary meeting will be every Tuesday, but we expect to see smaller groups choose to meet over a meal, take an easy hike, or undertake a service project at different times and places.",
+   "start": "2027-04-06T10:00:00-06:00",
+   "end": "2027-04-06T12:00:00-06:00",
+   "allDay": false,
+   "venue": "Classroom 1-2",
+   "onCampus": false,
+   "group": "Silver Warriors (Ages 55+) | Seniors Group",
    "category": "Connect Groups",
    "type": "Open To All"
   }

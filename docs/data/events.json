@@ -1,39 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-09T22:41-07:00",
- "hash": "fadd0e69846d357a",
+ "updated": "2026-12-10T15:31-07:00",
+ "hash": "877e874308119a64",
  "range": [
-  "2026-12-09",
-  "2027-04-08"
+  "2026-12-10",
+  "2027-04-09"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "10369-2026-12-09",
-   "title": "Middle School - Rooted",
-   "desc": "The Springs Church / Tent Area\n\n Colorado Springs CO\n\nStudents can be dropped off at the starting at 6:15pm. Service will be in the Tent Area.\n\nFor pick-up, students will be in the Tent Area.",
-   "start": "2026-12-09T18:30:00-07:00",
-   "end": "2026-12-09T20:30:00-07:00",
-   "allDay": false,
-   "venue": "Tent",
-   "onCampus": false,
-   "group": "Rooted Middle School Student Ministry",
-   "category": "Student Ministries",
-   "type": "Open To All"
-  },
-  {
-   "id": "10460-2026-12-09",
-   "title": "Springs High School",
-   "desc": "High School Youth Group",
-   "start": "2026-12-09T18:30:00-07:00",
-   "end": "2026-12-09T20:00:00-07:00",
-   "allDay": false,
-   "venue": "Staff Cleaning Crew",
-   "onCampus": false,
-   "group": "Anthem Youth",
-   "category": "Student Ministries",
-   "type": "Open To All"
-  },
   {
    "id": "10461-2026-12-11",
    "title": "Friday Prayer | Men's Group",
@@ -1475,6 +1449,32 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "10461-2027-04-09",
+   "title": "Friday Prayer | Men's Group",
+   "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
+   "start": "2027-04-09T06:00:00-06:00",
+   "end": "2027-04-09T07:30:00-06:00",
+   "allDay": false,
+   "venue": "Prayer Room",
+   "onCampus": false,
+   "group": "Friday Prayer | Men's Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
+   "id": "10995-2027-04-09",
+   "title": "Young Adults | Friday Service",
+   "desc": "",
+   "start": "2027-04-09T18:30:00-06:00",
+   "end": "2027-04-09T21:00:00-06:00",
+   "allDay": false,
+   "venue": "Garage/YA Room",
+   "onCampus": false,
+   "group": "Young Adults",
+   "category": "Adult Ministries",
    "type": "Open To All"
   }
  ]

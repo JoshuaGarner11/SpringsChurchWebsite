@@ -1,26 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-12T15:01-07:00",
- "hash": "04e85e65b96fa046",
+ "updated": "2026-12-13T02:39-07:00",
+ "hash": "ce42824cdab3ee3c",
  "range": [
-  "2026-12-12",
-  "2027-04-11"
+  "2026-12-13",
+  "2027-04-12"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "11091-2026-12-12",
-   "title": "Revelation Wellness | Women's Activity Group",
-   "desc": "Ladies, have you ever felt like your body is something you need to fix, hide, or constantly work on? Our culture tells us our bodies are too much, not enough, too old, too young… just never quite right. But God speaks a better word. Join Laura Schwarz, a certified Revelation Wellness Instructor and Health Coach, for the How to Love God & Your Body Meet Up for a life-giving time of worship, biblical teaching, and movement that brings joy instead of judgment. Together we'll learn what it means to love God and our bodies in a way that brings freedom and hope.",
-   "start": "2026-12-12T09:15:00-07:00",
-   "end": "2026-12-12T10:15:00-07:00",
-   "allDay": false,
-   "venue": "Kids' Auditorium",
-   "onCampus": false,
-   "group": "Revelation Wellness | Women's Activity Group",
-   "category": "Connect Groups",
-   "type": "Open To All"
-  },
   {
    "id": "11318-2026-12-13",
    "title": "Springs Kids Volunteer",

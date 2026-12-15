@@ -1,7 +1,7 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-11-25T19:48-07:00",
- "hash": "d1a659974abaaf91",
+ "updated": "2026-12-15T06:52-07:00",
+ "hash": "8530277de86bbbec",
  "items": [
   {
    "id": "1411",
@@ -38,14 +38,14 @@
   },
   {
    "id": "1373",
-   "name": "Grief Share | Support Group",
+   "name": "GriefShare | Support Group",
    "type": "CG: Adults",
    "department": "Connect Groups",
    "area": "Springs Church Building",
    "day": "Monday",
    "time": "6:30pm",
    "membership": "Request",
-   "desc": "A support group to help you move through the grief process. A GriefShare support group is a safe, welcoming place where people understand the difficult emotions of grief. Through this 13-week group, you'll discover what to expect in the days ahead and what's \"normal\" in grief. Since there are no neat, orderly stages of grief, you'll learn helpful ways of coping with grief, in all its unpredictability—and gain solid support each step of the way."
+   "desc": "Losing someone dear is one of life's most difficult times. GriefShare is a safe, welcoming support group where people understand the difficult emotions of grief. Through this 13-week group, you'll discover what to expect in the days ahead and what's \"normal\" in grief. Since there are no neat, orderly stages of grief, you'll learn helpful ways of coping with grief, in all its unpredictability—and gain solid support each step of the way."
   },
   {
    "id": "1325",

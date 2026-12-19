@@ -1,39 +1,13 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-17T05:55-07:00",
- "hash": "8aac24739a519b98",
+ "updated": "2026-12-19T03:43-07:00",
+ "hash": "f1244b7062c2f57c",
  "range": [
-  "2026-12-17",
-  "2027-04-16"
+  "2026-12-19",
+  "2027-04-18"
  ],
  "timezone": "America/Denver",
  "items": [
-  {
-   "id": "10461-2026-12-18",
-   "title": "Friday Prayer | Men's Group",
-   "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
-   "start": "2026-12-18T06:00:00-07:00",
-   "end": "2026-12-18T07:30:00-07:00",
-   "allDay": false,
-   "venue": "Prayer Room",
-   "onCampus": false,
-   "group": "Friday Prayer | Men's Group",
-   "category": "Connect Groups",
-   "type": "Open To All"
-  },
-  {
-   "id": "10995-2026-12-18",
-   "title": "Young Adults | Friday Service",
-   "desc": "",
-   "start": "2026-12-18T18:30:00-07:00",
-   "end": "2026-12-18T21:00:00-07:00",
-   "allDay": false,
-   "venue": "Garage/YA Room",
-   "onCampus": false,
-   "group": "Young Adults",
-   "category": "Adult Ministries",
-   "type": "Open To All"
-  },
   {
    "id": "11318-2026-12-20",
    "title": "Springs Kids Volunteer",
@@ -1449,6 +1423,19 @@
    "onCampus": false,
    "group": "Young Adults",
    "category": "Adult Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11318-2027-04-18",
+   "title": "Springs Kids Volunteer",
+   "desc": "",
+   "start": "2027-04-18T10:00:00-06:00",
+   "end": "2027-04-18T12:00:00-06:00",
+   "allDay": false,
+   "venue": "",
+   "onCampus": true,
+   "group": "Springs Kids Volunteer",
+   "category": "Children Ministry Volunteers",
    "type": "Open To All"
   }
  ]

@@ -1,9 +1,16 @@
 {
  "source": "YouTube playlist PL0-75bzYYynk7GXBRfMBT-JD0AyuKTZIo via scripts/sermon_sync.py",
- "updated": "2026-12-20T23:50+00:00",
- "hash": "b2fca6bf94aa451a",
- "photo": "https://res.cloudinary.com/thechurchcov3production/image/fetch/f_auto/https://media.thechurchcoassets.com/accounts/4185/8cb72a3b-e42b-4928-b7fb-a93a0035d0c0-./web-hero__largepreview__.webp",
+ "updated": "2026-12-25T11:05+00:00",
+ "hash": "8727806e89ef2c80",
+ "photo": "https://res.cloudinary.com/thechurchcov3production/image/fetch/f_auto/https://media.thechurchcoassets.com/accounts/4185/8c269890-33c7-4b88-9e9c-27179bdfeec3-./christmas-eve-billy-home__largepreview__.webp",
  "items": [
+  {
+   "id": "nigFDx1A-Yo",
+   "title": "Good News and Great Joy",
+   "speaker": "Billy Coker",
+   "date": "December 20, 2026",
+   "thumb": "https://i.ytimg.com/vi/nigFDx1A-Yo/hqdefault.jpg"
+  },
   {
    "id": "6G10KpF-xxg",
    "title": "The Night God Knocked and No One Answered",
@@ -27,14 +34,6 @@
    "date": "December 6, 2026",
    "thumb": "https://i.ytimg.com/vi/y2Dfc9Gh0C8/hqdefault.jpg",
    "service": "dey5xTIhg70"
-  },
-  {
-   "id": "7keP1_b8BR4",
-   "title": "The Watchman Within",
-   "speaker": "Gary Barkalow",
-   "date": "November 29, 2026",
-   "thumb": "https://i.ytimg.com/vi/7keP1_b8BR4/hqdefault.jpg",
-   "service": "tykeTbbvlv4"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-25T06:37-07:00",
- "hash": "d37acbdb2db3d783",
+ "updated": "2026-12-26T05:54-07:00",
+ "hash": "81a29c375665d252",
  "range": [
-  "2026-12-25",
-  "2027-04-24"
+  "2026-12-26",
+  "2027-04-25"
  ],
  "timezone": "America/Denver",
  "items": [
@@ -1462,6 +1462,19 @@
    "onCampus": false,
    "group": "Young Adults",
    "category": "Adult Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11318-2027-04-25",
+   "title": "Springs Kids Volunteer",
+   "desc": "",
+   "start": "2027-04-25T10:00:00-06:00",
+   "end": "2027-04-25T12:00:00-06:00",
+   "allDay": false,
+   "venue": "",
+   "onCampus": true,
+   "group": "Springs Kids Volunteer",
+   "category": "Children Ministry Volunteers",
    "type": "Open To All"
   }
  ]

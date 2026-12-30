@@ -1,7 +1,7 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-29T03:50-07:00",
- "hash": "3eedd529f41b60b0",
+ "updated": "2026-12-29T17:33-07:00",
+ "hash": "fc2172f6efd45866",
  "range": [
   "2026-12-29",
   "2027-04-28"
@@ -178,6 +178,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-01-14",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-01-14T18:30:00-07:00",
+   "end": "2027-01-14T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-01-15",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -239,6 +252,19 @@
    "venue": "Classroom 1-2",
    "onCampus": false,
    "group": "Silver Warriors (Ages 55+) | Seniors Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-01-21",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-01-21T18:30:00-07:00",
+   "end": "2027-01-21T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
    "category": "Connect Groups",
    "type": "Open To All"
   },
@@ -334,6 +360,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-01-28",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-01-28T18:30:00-07:00",
+   "end": "2027-01-28T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-01-29",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -422,6 +461,19 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-02-04",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-02-04T18:30:00-07:00",
+   "end": "2027-02-04T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   },
   {
@@ -529,6 +581,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-02-11",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-02-11T18:30:00-07:00",
+   "end": "2027-02-11T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-02-12",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -617,6 +682,19 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-02-18",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-02-18T18:30:00-07:00",
+   "end": "2027-02-18T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   },
   {
@@ -711,6 +789,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-02-25",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-02-25T18:30:00-07:00",
+   "end": "2027-02-25T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-02-26",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -799,6 +890,19 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-03-04",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-03-04T18:30:00-07:00",
+   "end": "2027-03-04T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   },
   {
@@ -906,6 +1010,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-03-11",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-03-11T18:30:00-07:00",
+   "end": "2027-03-11T20:30:00-07:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-03-12",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -994,6 +1111,19 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-03-18",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-03-18T18:30:00-06:00",
+   "end": "2027-03-18T20:30:00-06:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   },
   {
@@ -1088,6 +1218,19 @@
    "type": "Open To All"
   },
   {
+   "id": "11372-2027-03-25",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-03-25T18:30:00-06:00",
+   "end": "2027-03-25T20:30:00-06:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
+   "type": "Open To All"
+  },
+  {
    "id": "10461-2027-03-26",
    "title": "Friday Prayer | Men's Group",
    "desc": "\"Iron Sharpens Iron\" (Proverbs 27:17)\n\nAn informal fellowship of men committed to prayer for each other, our families, the Lord's church, and our nation. We develop friendships and encourage one another to know and serve Jesus, unified in our belief that God hears and answers prayer.\n\nOn-line participation is available for those who are not able to join us in person.",
@@ -1176,6 +1319,19 @@
    "onCampus": false,
    "group": "Anthem Youth",
    "category": "Student Ministries",
+   "type": "Open To All"
+  },
+  {
+   "id": "11372-2027-04-01",
+   "title": "Broadmoor Waltz Lessons",
+   "desc": "Looking to brush up your dancing skills? In fourteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker.",
+   "start": "2027-04-01T18:30:00-06:00",
+   "end": "2027-04-01T20:30:00-06:00",
+   "allDay": false,
+   "venue": "Office Area",
+   "onCampus": false,
+   "group": "Broadmoor Waltz Lessons | Co-Ed Activity Group",
+   "category": "Connect Groups",
    "type": "Open To All"
   },
   {

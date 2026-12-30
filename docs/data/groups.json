@@ -1,7 +1,7 @@
 {
  "source": "CCB (Pushpay ChMS) via scripts/ccb_sync.py",
- "updated": "2026-12-15T06:52-07:00",
- "hash": "8530277de86bbbec",
+ "updated": "2026-12-29T17:33-07:00",
+ "hash": "2ec44c5bc2ca13cf",
  "items": [
   {
    "id": "1411",
@@ -122,7 +122,7 @@
    "day": "Thursday",
    "time": "6:30pm",
    "membership": "Request",
-   "desc": "Looking to brush up your dancing skills? In sixteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club."
+   "desc": "Looking to brush up your dancing skills? In sixteen weeks, learn how to pattern waltz for fun and for free. Couples will learn twelve choreographed waltz dances used by The Broadmoor Waltz Club. Taught by seasoned dancers Bruce & Beth Parker."
   },
   {
    "id": "317",
